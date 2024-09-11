@@ -1,3 +1,6 @@
+## 🚨 Trouble
+한글로 채팅글 작성 시 가장 끝 글자가 중복되어 제출되는 문제 발생
+
 ## 🛠 Attempt
 
 **문제 원인 : IME composition**
