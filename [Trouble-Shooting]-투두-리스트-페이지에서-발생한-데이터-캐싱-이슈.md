@@ -11,7 +11,7 @@ Next.js의 SSG(Static Site Generation) 방식으로 인해, 빌드 타임에 캐
 처음에는 SSR(Server-Side Rendering)을 고려했지만, 비교적 단순한 todo 리스트 데이터를 다루고 있어 CSR(Client-Side Rendering) 선택.
 
 
-## ⛓ Solution
+## 🔓 Solution
 
 CSR 방식을 사용하여 데이터를 fetch하고, 페이지 로드 후 실시간으로 업데이트할 수 있도록 구현.
 
